@@ -3,28 +3,28 @@
 class Wekoya < Formula
   desc "AI pair programming, built and priced for African developers"
   homepage "https://wekoya.tech"
-  version "0.1.21"
+  version "0.1.22"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.21/wekoya-code-darwin-arm64.tar.gz"
-      sha256 "33a315b537bec61ba086088db1f08f1c7b8cbbdd57ca4ae070e6503af3acd3e1"
+      url "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.22/wekoya-code-darwin-arm64.tar.gz"
+      sha256 "4ff71a3a8a80e6aba5302c4d56f78ceb0476ade0bc24191073f4f6cc317237e8"
     end
     on_intel do
-      url "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.21/wekoya-code-darwin-x64.tar.gz"
-      sha256 "d8c97078b4bc06f9ec984927aee80a26d108d4567c40e2f118c6ced668d2facd"
+      url "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.22/wekoya-code-darwin-x64.tar.gz"
+      sha256 "f7b5918f0b80e337a3280b75dd36d938346dbda5a1da8a5ec43ee0eb8e9cf0bf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.21/wekoya-code-linux-arm64.tar.gz"
-      sha256 "7391332f1dbcf59eb03e6212acff0727b24b919c4f566bf0bdae13ebeb726a0c"
+      url "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.22/wekoya-code-linux-arm64.tar.gz"
+      sha256 "e14fdb200db799899e0c73662685f4a7d86a982b4f59f734e94fc5ea331eab78"
     end
     on_intel do
-      url "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.21/wekoya-code-linux-x64.tar.gz"
-      sha256 "1471038de174d9b238aa78fe0927b929b6409c15866275d5a09b6358dc971807"
+      url "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.22/wekoya-code-linux-x64.tar.gz"
+      sha256 "4d59919ea1a3766f22751d5c326f3d6eadab336e30712108cf1f162865aaadf6"
     end
   end
 
